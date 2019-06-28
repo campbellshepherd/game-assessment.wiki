@@ -13,6 +13,7 @@ I am going to make a simple game for seven year olds where the player can contro
 * Position of the ogre
 * The music of the game
 * Position of the enemies
+## Variables
 ## Processing
 ## Wire frame
 ## 
