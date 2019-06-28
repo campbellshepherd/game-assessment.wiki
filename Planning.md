@@ -14,6 +14,10 @@ I am going to make a simple game for seven year olds where the player can contro
 * The music of the game
 * Position of the enemies
 ## Variables
+* score as integer
+* lives as integer
+* name as string
+* 
 ## Processing
 ## Wire frame
 ## 
