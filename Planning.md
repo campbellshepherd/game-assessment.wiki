@@ -20,5 +20,6 @@ I am going to make a simple game for seven year olds where the player can contro
 * 
 ## Processing
 ## Wire frame
-## 
-
+## pseudo code
+`big`                                                                                                                
+`theo`
