@@ -6,14 +6,14 @@ I finished the first layout for my ui but didn't add any code here is what it lo
 I made the ogre class and made the start position and size of the ogre rectangle and the image and made it draw on the panel but is flickering.
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/version%20s.PNG)
 ## finished ogre movement with boundary
-added all the code to make the ogre move around the game panel and added the boundary position to make it not move outisde of the game panel and added a timer for the movement.
-here is the ints and bools at this stage 
+added all the code to make the ogre move around the game panel and added the boundary position to make it not move outisde of the game panel and added a timer for the movement having small tick timer with not many pixels moved to make the movement feel better and giving the player more control.
+here is the ints and bools at this stage.
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/moving%20ints%20and%20bools.PNG)
-here is the keydata code
+here is the keydata code.
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/moving%20keydata.PNG)
-here is the timer and paint code
+here is the timer and paint code.
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/moving%20timer%20and%20paint.PNG)
-here is the  ogrecode in the class
+here is the  ogrecode in the class.
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/moving%20ogre.PNG)
 ## enemie class created
 made a new class for the enemy code to go into and start putting in the ints and bools for it and added the code the makes the game panel look smother.
@@ -21,3 +21,20 @@ Image of the new class
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/enemy.PNG)
 Image of the code making it run smother
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/enemy%20smothing%20code.PNG)
+## Multiple enemy's drawn
+draws multiple enemy's onto the game panel
+here is the enemy class code
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/multiple%20enemy%20code.PNG)
+here is the form code
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/multiple%20enemy%20form.PNG)
+here is the the drawing code
+https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/mutiple%20enemy%20drawing%20code.PNG
+## Enemy moving 
+I added a new timer for the enemys to move and i changed the size of the ogre so it was easy to move around the enemys but still big enogth to see.
+enemy class code
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/enemyMoving.PNG)
+form code
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/enemyMovingForm.PNG)
+changed enemy code
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/enemyMovingOgre.PNG)
+
