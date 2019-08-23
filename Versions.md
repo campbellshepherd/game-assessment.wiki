@@ -37,5 +37,27 @@ form code
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/enemyMovingForm.PNG)
 changed enemy code
 ![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/enemyMovingOgre.PNG)
-## Added score code to 
+## Added score code to game 
+added a new int called score that goes up when enemy reach end of the panel and is connected to a panel
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/score.PNG)
+and changes in the enemy class
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/scoreEnemy.PNG)
+## made game panel and enemy's bigger
+i increased the size of the game panel as i had criticize that it was to small and same with the enemys
+## lives
+I added a new int called lives that concets with a text box where the player can decide how many they have 
+here is the code changes
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/added%20lifes.PNG)
+## speed up
+i added a timer that slowly makes the enemy timer interval go down making its speed increase over time but it evently crashes as the interval goes to negative here is the code
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/speedup.PNG)
+## added start check
+added true false bools for start to be enabled and for them to be true they have to have only numbers or letter for where it applies
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/checklives.PNG)
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/checkname.PNG)
+## added gun code
+added a new class called gun and added some more code around it
+![](https://github.com/campbellshepherd/game-assessment/blob/master/VersionScreenShoots/gun.PNG)
+## after this it is my final version apart from user feedback
+
 
